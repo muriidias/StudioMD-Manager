@@ -1,0 +1,100 @@
+StudioMD Manager 0.4.1
+======================
+
+NOVIDADE 0.4.1 — ATALHO NA ÁREA DE TRABALHO
+
+- Novo ícone do StudioMD Manager para o Windows.
+- O instalador cria o atalho automaticamente.
+- O atalho localiza a Área de Trabalho, inclusive no OneDrive.
+- Na versão Python, o programa abre sem deixar o terminal visível.
+- Depois da compilação, o atalho passa a abrir o arquivo .exe.
+
+Para criar ou refazer o atalho manualmente, dê dois cliques em:
+
+criar_atalho_area_de_trabalho.bat
+
+NOVIDADE 0.4.0 — ACESSO ADMINISTRATIVO
+
+- Tela de primeiro acesso para criar o administrador.
+- Login obrigatório antes de abrir o Dashboard.
+- Senha protegida por hash; a senha não fica gravada em texto.
+- Código de recuperação apresentado e copiado no primeiro acesso.
+- Recuperação de senha diretamente pela tela de login.
+- Bloqueio temporário depois de cinco tentativas incorretas.
+- Área "Minha conta" para alterar senha e renovar o código.
+- Botão "Sair" para encerrar a sessão.
+- O último nome de usuário é lembrado automaticamente.
+
+IMPORTANTE NO PRIMEIRO ACESSO
+
+1. Informe seu nome.
+2. Crie um usuário com pelo menos 3 caracteres.
+3. Crie uma senha com 8 caracteres, uma letra e um número.
+4. Guarde o código de recuperação mostrado pelo programa.
+
+Se perder a senha e o código de recuperação, o acesso não poderá
+ser recuperado pela tela de login.
+
+CORREÇÃO 0.3.2
+
+- Corrigida a abertura de bancos criados por versões antigas.
+- Corrigidos os imports de compatibilidade de controllers e services.
+- Erros da geração em segundo plano agora são gravados no log.
+- A mensagem de erro informa o tipo, o detalhe e o caminho do log.
+- Imports do aplicativo também ficam protegidos pelo relatório de erro.
+
+COMO INSTALAR ESTA ATUALIZAÇÃO
+
+1. Feche o StudioMD Manager.
+2. Faça uma cópia de segurança da pasta do projeto antigo.
+3. Extraia o ZIP.
+4. Copie os arquivos extraídos para a pasta do projeto antigo,
+   substituindo os arquivos quando o Windows perguntar.
+5. Abra o terminal na pasta StudioMD_Manager e execute:
+
+   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+6. Abra o programa pelo run.bat.
+
+Se preferir usar uma pasta totalmente nova, crie primeiro o ambiente:
+
+   py -m venv .venv
+   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+Os clientes, produtos, orçamentos e pedidos já cadastrados continuam
+armazenados em:
+
+%LOCALAPPDATA%\StudioMD Manager
+
+O banco de dados será atualizado automaticamente na primeira abertura.
+
+PRIMEIRA CONFIGURAÇÃO
+
+1. Abra a página Configurações.
+2. Preencha os dados do Studio MD.
+3. Escolha a logo, a cor principal e a pasta dos PDFs.
+4. Se desejar, cadastre a chave PIX e ative o QR Code.
+5. Clique em Salvar configurações.
+
+NOVOS RECURSOS
+
+- Dados do Studio MD e do cliente no PDF.
+- Cor, logo e pasta dos PDFs configuráveis.
+- Condições comerciais configuráveis.
+- Versões automáticas dos orçamentos.
+- Registro de aceite.
+- Pedido criado automaticamente após a aprovação.
+- Pagamentos parciais e histórico financeiro.
+- Envio facilitado pelo WhatsApp.
+- QR Code PIX opcional.
+- Dashboard atualizado pelos valores realmente recebidos.
+
+PARA GERAR O APLICATIVO DO WINDOWS
+
+Depois de testar a atualização, execute:
+
+build_windows.bat
+
+O aplicativo será criado em:
+
+dist\StudioMD Manager\StudioMD Manager.exe

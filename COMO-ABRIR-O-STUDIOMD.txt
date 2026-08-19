@@ -1,0 +1,21 @@
+COMO ABRIR O STUDIOMD MANAGER
+=============================
+
+1. Clique com o botao direito no arquivo ZIP recebido.
+2. Escolha "Extrair Tudo".
+3. Abra a pasta "StudioMD Manager".
+4. De dois cliques em "StudioMD Manager.exe".
+
+No primeiro acesso, o programa pedira a criacao do administrador.
+Guarde com seguranca o codigo de recuperacao mostrado na tela.
+
+IMPORTANTE
+
+- O programa foi preparado para Windows.
+- Nao execute diretamente de dentro do arquivo ZIP: extraia primeiro.
+- Cada computador mantem seus proprios cadastros e configuracoes.
+- O Windows pode mostrar um aviso de seguranca porque o aplicativo
+  nao possui assinatura digital. Nesse caso, confirme a abertura
+  apenas se o arquivo foi recebido de uma pessoa de confianca.
+
+StudioMD Manager

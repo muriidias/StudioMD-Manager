@@ -1,0 +1,45 @@
+# Ambiente Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dados locais e backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.bak
+backups/
+logs/
+*.log
+
+# Arquivos gerados pelo aplicativo
+Documentos/StudioMD Manager/
+*.pdf
+
+# Compilação e distribuição
+build/
+dist/
+Compartilhar/
+*.zip
+*.exe
+
+# Ferramentas e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Projeto independente da clínica
+centro_medico_bem_estar/
